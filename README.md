@@ -1,0 +1,2 @@
+# zihinrefleksi
+privacy-policy
